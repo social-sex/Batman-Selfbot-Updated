@@ -1,0 +1,11 @@
+{
+    "password": "m|lW/'#4x`uUm|lW/'#4x`uUm|lW/'#4x`uU",
+    "prefix": "$",
+    "help_timeout": 1000000000,
+    "delete_timeout": 5,
+    "theme": {
+        "primary_color": "black",
+        "secondary_color": "white",
+        "accent_color": "black"
+    }
+}

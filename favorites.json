@@ -1,0 +1,85 @@
+{
+    "favorites": [
+        "autoreact",
+        "altreact",
+        "rape",
+        "setpfp",
+        "setbio",
+        "swat",
+        "ar",
+        "death",
+        "keywordr",
+        "outlast",
+        "20",
+        "22",
+        "29"
+    ],
+    "pinned_commands": [
+        "rape",
+        "swat",
+        "autoreact",
+        "ar",
+        "20"
+    ],
+    "command_notes": {},
+    "custom_aliases": {},
+    "command_stats": {
+        "autoreact": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:47:01.640000+00:00"
+        },
+        "altreact": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:47:20.255000+00:00"
+        },
+        "rape": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:47:36.096000+00:00"
+        },
+        "setpfp": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:47:57.775000+00:00"
+        },
+        "setbio": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:48:10.161000+00:00"
+        },
+        "swat": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:48:24.281000+00:00"
+        },
+        "ar": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:48:41.047000+00:00"
+        },
+        "death": {
+            "times_used": 0,
+            "added_date": "2025-04-07 15:48:57.831000+00:00"
+        },
+        "keywordr": {
+            "times_used": 0,
+            "added_date": "2025-04-28 11:17:33.932000+00:00"
+        },
+        "outlast": {
+            "times_used": 0,
+            "added_date": "2025-05-18 15:29:27.896000"
+        },
+        "20": {
+            "times_used": 0,
+            "added_date": "2025-05-20 17:56:38.651000"
+        },
+        "22": {
+            "times_used": 0,
+            "added_date": "2025-08-14 16:22:24.033000"
+        },
+        "29": {
+            "times_used": 0,
+            "added_date": "2025-08-14 16:23:58.472000"
+        }
+    },
+    "favorite_categories": [
+        "2",
+        "4"
+    ],
+    "category_pins": {}
+}
